@@ -1,5 +1,5 @@
 {
-  "name": "chatterboxio-mcp-server",
+  "name": "@iflow-mcp/chatterboxio-mcp-server",
   "version": "1.0.0",
   "description": "",
   "type": "module",
